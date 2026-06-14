@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" id="csrf-token" content="{{csrf_token()}}">
+    <title>AJAX</title>
+</head>
+<body>
+
+<h1 id="titel">
+</h1>
+<script>
+    function loadMessage() {
+        const xhr = new XMLHttpRequest();
+        xhr.open("GET", "static/message.json");
+        xhr.onreadystatechange = function () {
+            if (xhr.readyState === 4 && xhr.status === 200) {
+                const data = JSON.parse(xhr.responseText);
+                document.getElementById("titel").textContent = data.message;
+            }
+        };
+        xhr.send();
+    }
+    loadMessage();
+    setInterval(loadMessage, 3000);
+</script>
+
+
+</body>
+</html>

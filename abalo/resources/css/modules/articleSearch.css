@@ -1,0 +1,98 @@
+/* ============================================
+   Article Search & Shopping Cart Styles
+   ============================================ */
+
+table {
+    border-collapse: collapse;
+    width: 60%;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background: #f5f5f5;
+}
+
+.cart {
+    margin-bottom: 20px;
+}
+
+.cart svg {
+    position: relative;
+    display: inline-block;
+}
+
+#cartList {
+    list-style: none;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+#cartList li {
+    padding: 8px;
+    background-color: white;
+    margin-bottom: 5px;
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #eee;
+}
+
+#cartList button {
+    padding: 5px 10px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#cartList button:hover {
+    background-color: #c82333;
+}
+
+.plusBtn,
+.removeBtn {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.plusBtn {
+    background-color: #28a745;
+    color: white;
+}
+
+.plusBtn:hover {
+    background-color: #218838;
+    transform: scale(1.05);
+}
+
+.removeBtn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.removeBtn:hover {
+    background-color: #c82333;
+    transform: scale(1.05);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+

@@ -1,0 +1,21 @@
+GET http://127.0.0.1:8000/api/articles
+###
+GET http://127.0.0.1:8000/api/articles?search=toy
+
+###
+GET 127.0.0.1:8000/articles/toy
+
+###
+POST http://127.0.0.1:8000/api/articles
+Content-Type: application/json
+
+{
+    "name": "test",
+    "price": 100,
+    "description": "The fourth installment of the Toy Story franchise."
+
+}
+
+###
+DELETE http://127.0.0.1:8000/api/articles/120
+
